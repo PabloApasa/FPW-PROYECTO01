@@ -23,22 +23,17 @@ body {
 
 .div1 {
     background-color: #2196F3;
-    /* Azul */
     transform: translate(-50%, -140%) rotate(70deg);
-    /*z-index: 3;*/
 }
 
 .div2 {
     background-color: #FFC107;
-    /* Amarillo */
     transform: translate(-100%, -40%) rotate(70deg);
-    /* Para superponer, puedes usar un z-index más alto */
     z-index: 1;
 }
 
 .div3 {
     background-color: #FF5722;
-    /* Naranja */
     transform: translate(-150%, 50%) rotate(70deg);
     z-index: 2;
 }
